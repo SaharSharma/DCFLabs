@@ -1,0 +1,9 @@
+tcl  
+transaction are made up of multiple statements to complete a task
+transaction are for writing data
+consist of Dml statements 
+but ddl do interfere with tcl 
+
+check all steps if succcessful commit it. 
+
+ 
